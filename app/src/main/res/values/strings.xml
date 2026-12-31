@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">IsoDroid</string>
+    <string name="cd_instance_icon">Virtual Android instance</string>
+    <string name="cd_app_icon">Virtual app icon</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_home">Home</string>
+    <string name="cd_recents">Recent apps</string>
+    <string name="cd_power">Reboot virtual device</string>
+    <string name="cd_snapshot">Save snapshot</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_add">Create</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_more">More options</string>
+    <string name="cd_hero_banner">IsoDroid virtual containment core illustration</string>
+    <string name="cd_sandbox_shield">Isolated sandbox shield illustration</string>
+    <string name="cd_wallpaper">Virtual device wallpaper</string>
+    <string name="nav_instances">Instances</string>
+    <string name="nav_emulator">Emulator</string>
+    <string name="nav_packages">Packages</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="policy_isolation_note">IsoDroid isolates all virtual apps, storage, notes, and web sessions inside private app storage. External APK files are statically inspected in a quarantined sandbox rather than dynamically executed, keeping the host Android OS untouched.</string>
+</resources>

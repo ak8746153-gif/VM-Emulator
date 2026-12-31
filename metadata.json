@@ -1,0 +1,6 @@
+{
+  "name": "IsoDroid",
+  "description": "Isolated virtual Android sandbox environment to create container instances, inspect APKs, manage a local filesystem, and install and run sandboxed apps separately from the host system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
